@@ -1,0 +1,13 @@
+import os
+ENTRY = (
+"★☆☆☆☆ She rage-quit mid-proposal at 11:48 p.m.; my fiancee has been kneeling in the tavern since March, ring out, knees gone."
+)
+def main():
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+    print(ENTRY)
+
+if __name__ == "__main__":
+    main()
